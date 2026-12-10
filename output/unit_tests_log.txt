@@ -1,0 +1,9 @@
+PASS test_separate_fruits_counted
+PASS test_touching_fruits_split
+PASS test_empty_background_no_detection
+PASS test_grey_object_rejected
+PASS test_elongated_object_rejected
+PASS test_classifier_rules
+PASS test_shape_features_circle
+PASS test_flood_watershed_two_basins
+8/8 tests passed

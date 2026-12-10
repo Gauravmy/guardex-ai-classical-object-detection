@@ -1,0 +1,150 @@
+{
+  "synthetic": true,
+  "seed": 7,
+  "background": "linen",
+  "image": "fruits_SYNTHETIC.jpg",
+  "width": 1600,
+  "height": 1200,
+  "objects": [
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 994.1,
+      "cy": 670.2,
+      "r": 106.6,
+      "touching": true,
+      "bbox": [
+        887,
+        563,
+        213,
+        213
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "red",
+      "cx": 430.6,
+      "cy": 183.9,
+      "r": 107.2,
+      "touching": false,
+      "bbox": [
+        323,
+        76,
+        214,
+        214
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "red",
+      "cx": 293.2,
+      "cy": 864.3,
+      "r": 107.1,
+      "touching": false,
+      "bbox": [
+        186,
+        757,
+        214,
+        214
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 1151.4,
+      "cy": 528.9,
+      "r": 109.1,
+      "touching": true,
+      "bbox": [
+        1042,
+        419,
+        218,
+        218
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "red",
+      "cx": 821.0,
+      "cy": 747.3,
+      "r": 87.5,
+      "touching": true,
+      "bbox": [
+        733,
+        659,
+        174,
+        174
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 1368.0,
+      "cy": 918.6,
+      "r": 110.7,
+      "touching": false,
+      "bbox": [
+        1257,
+        807,
+        221,
+        221
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 1006.0,
+      "cy": 394.9,
+      "r": 94.0,
+      "touching": true,
+      "bbox": [
+        911,
+        300,
+        188,
+        188
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 1164.2,
+      "cy": 238.6,
+      "r": 100.7,
+      "touching": false,
+      "bbox": [
+        1063,
+        137,
+        201,
+        201
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "red",
+      "cx": 461.3,
+      "cy": 414.7,
+      "r": 100.5,
+      "touching": false,
+      "bbox": [
+        360,
+        314,
+        200,
+        200
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 579.7,
+      "cy": 987.9,
+      "r": 99.7,
+      "touching": false,
+      "bbox": [
+        479,
+        888,
+        199,
+        199
+      ]
+    }
+  ]
+}

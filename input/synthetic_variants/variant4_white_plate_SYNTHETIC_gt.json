@@ -1,0 +1,136 @@
+{
+  "synthetic": true,
+  "seed": 103,
+  "background": "white_plate",
+  "image": "variant4_white_plate_SYNTHETIC.jpg",
+  "width": 1600,
+  "height": 1200,
+  "objects": [
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 660.1,
+      "cy": 196.5,
+      "r": 117.2,
+      "touching": true,
+      "bbox": [
+        542,
+        79,
+        234,
+        234
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 796.6,
+      "cy": 373.5,
+      "r": 106.5,
+      "touching": true,
+      "bbox": [
+        690,
+        267,
+        212,
+        212
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 754.2,
+      "cy": 581.2,
+      "r": 105.9,
+      "touching": true,
+      "bbox": [
+        648,
+        475,
+        211,
+        211
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 147.6,
+      "cy": 912.3,
+      "r": 91.9,
+      "touching": false,
+      "bbox": [
+        55,
+        820,
+        183,
+        183
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 844.6,
+      "cy": 972.3,
+      "r": 111.5,
+      "touching": false,
+      "bbox": [
+        733,
+        860,
+        222,
+        222
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 991.2,
+      "cy": 375.8,
+      "r": 94.2,
+      "touching": true,
+      "bbox": [
+        896,
+        281,
+        188,
+        188
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "red",
+      "cx": 1116.7,
+      "cy": 671.0,
+      "r": 113.8,
+      "touching": false,
+      "bbox": [
+        1002,
+        557,
+        227,
+        227
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 460.6,
+      "cy": 985.2,
+      "r": 106.4,
+      "touching": false,
+      "bbox": [
+        354,
+        878,
+        212,
+        212
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 418.7,
+      "cy": 587.3,
+      "r": 106.0,
+      "touching": false,
+      "bbox": [
+        312,
+        481,
+        212,
+        212
+      ]
+    }
+  ]
+}

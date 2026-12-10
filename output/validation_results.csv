@@ -1,0 +1,13 @@
+image,synthetic,ref_count_apples,ref_count_oranges,count_matches_reference,apples,oranges,total,gt_apples,gt_oranges,gt_total,matched,false_detections,missed,misclassified,precision,recall,label_accuracy,rejected_regions,runtime_ms
+fruits_SYNTHETIC.jpg,True,,,,5,5,10,5,5,10,10,0,0,0,1.0,1.0,1.0,0,2026.1
+stress1_linen_SYNTHETIC.jpg,True,,,,4,5,9,4,5,9,9,0,0,0,1.0,1.0,1.0,0,2833.3
+stress2_slate_SYNTHETIC.jpg,True,,,,4,5,9,4,5,9,9,0,0,0,1.0,1.0,1.0,0,2659.4
+stress3_light_wood_SYNTHETIC.jpg,True,,,,4,4,8,4,4,8,8,0,0,0,1.0,1.0,1.0,0,2279.7
+stress4_white_plate_SYNTHETIC.jpg,True,,,,4,5,9,4,5,9,9,0,0,0,1.0,1.0,1.0,0,2375.3
+stress5_linen_SYNTHETIC.jpg,True,,,,5,5,10,5,5,10,10,0,0,0,1.0,1.0,1.0,0,2537.4
+stress6_slate_SYNTHETIC.jpg,True,,,,5,5,10,5,5,10,10,0,0,0,1.0,1.0,1.0,0,2607.5
+variant1_linen_SYNTHETIC.jpg,True,,,,5,5,10,5,5,10,10,0,0,0,1.0,1.0,1.0,0,2517.6
+variant2_slate_SYNTHETIC.jpg,True,,,,4,5,9,4,5,9,9,0,0,0,1.0,1.0,1.0,0,2389.4
+variant3_light_wood_SYNTHETIC.jpg,True,,,,4,4,8,4,4,8,8,0,0,0,1.0,1.0,1.0,0,2535.8
+variant4_white_plate_SYNTHETIC.jpg,True,,,,5,4,9,5,4,9,9,0,0,0,1.0,1.0,1.0,0,2539.1
+fruits.jpg,False,3,2,True,3,2,5,,,,,,,,,,,3,4954.4

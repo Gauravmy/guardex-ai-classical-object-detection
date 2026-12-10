@@ -1,0 +1,10 @@
+# python detect.py --image input/fruits.jpg   (2026-12-10T17:38:00+05:30, Python 3.11.9, OpenCV 4.12.0)
+[detect] fruits.jpg: APPLES 3 | ORANGES 2 | TOTAL 5 (3 region(s) rejected) in 11591 ms
+   #1  APPLE  score=0.01 centre=[1477.7, 1197.8] evidence={'colour_orange': 2.134, 'colour_apple': -1.229, 'hue_spread': -0.112, 'specular': 0.494, 'texture': 0.0, 'streaks': -4.0}
+   #2  APPLE  score=0.00 centre=[2507.1, 1223.3] evidence={'colour_orange': 0.921, 'colour_apple': -2.138, 'hue_spread': 0.144, 'specular': 1.0, 'texture': 0.0, 'streaks': -4.0}
+   #3  ORANGE score=0.99 centre=[3299.0, 1580.7] evidence={'colour_orange': 2.652, 'colour_apple': -0.756, 'hue_spread': 0.485, 'specular': 1.0, 'texture': 0.0, 'streaks': -0.0}
+   #4  APPLE  score=0.17 centre=[1875.6, 1816.0] evidence={'colour_orange': 2.865, 'colour_apple': -0.684, 'hue_spread': 0.342, 'specular': 0.977, 'texture': 0.0, 'streaks': -4.0}
+   #5  ORANGE score=0.99 centre=[2811.9, 2132.3] evidence={'colour_orange': 2.601, 'colour_apple': -0.596, 'hue_spread': 0.617, 'specular': 1.0, 'texture': 0.0, 'streaks': -0.0}
+   rejected at [1203.0, 323.2]: not round, not convex, elongated
+   rejected at [137.0, 1273.1]: not round, elongated
+   rejected at [447.7, 2901.4]: not round, not convex

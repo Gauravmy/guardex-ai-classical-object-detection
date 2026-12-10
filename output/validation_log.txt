@@ -1,0 +1,14 @@
+fruits_SYNTHETIC.jpg                       A 5 O 5 | GT A 5 O 5 | FP 0 FN 0 wrong label 0 | 2026 ms
+stress1_linen_SYNTHETIC.jpg                A 4 O 5 | GT A 4 O 5 | FP 0 FN 0 wrong label 0 | 2833 ms
+stress2_slate_SYNTHETIC.jpg                A 4 O 5 | GT A 4 O 5 | FP 0 FN 0 wrong label 0 | 2659 ms
+stress3_light_wood_SYNTHETIC.jpg           A 4 O 4 | GT A 4 O 4 | FP 0 FN 0 wrong label 0 | 2280 ms
+stress4_white_plate_SYNTHETIC.jpg          A 4 O 5 | GT A 4 O 5 | FP 0 FN 0 wrong label 0 | 2375 ms
+stress5_linen_SYNTHETIC.jpg                A 5 O 5 | GT A 5 O 5 | FP 0 FN 0 wrong label 0 | 2537 ms
+stress6_slate_SYNTHETIC.jpg                A 5 O 5 | GT A 5 O 5 | FP 0 FN 0 wrong label 0 | 2608 ms
+variant1_linen_SYNTHETIC.jpg               A 5 O 5 | GT A 5 O 5 | FP 0 FN 0 wrong label 0 | 2518 ms
+variant2_slate_SYNTHETIC.jpg               A 4 O 5 | GT A 4 O 5 | FP 0 FN 0 wrong label 0 | 2389 ms
+variant3_light_wood_SYNTHETIC.jpg          A 4 O 4 | GT A 4 O 4 | FP 0 FN 0 wrong label 0 | 2536 ms
+variant4_white_plate_SYNTHETIC.jpg         A 5 O 4 | GT A 5 O 4 | FP 0 FN 0 wrong label 0 | 2539 ms
+fruits.jpg                                 A 3 O 2 | GT A None O None | FP None FN None wrong label None | 4954 ms | REAL PHOTO, visual reference A 3 O 2
+TOTAL: {'images': 12, 'scored_images': 11, 'gt_objects': 101, 'matched': 101, 'false_detections': 0, 'missed': 0, 'misclassified': 0, 'mean_runtime_ms': 2687.9, 'precision': 1.0, 'recall': 1.0, 'label_accuracy': 1.0}
+no pretrained / deep-learning model used: True  

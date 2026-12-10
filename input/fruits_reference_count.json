@@ -1,0 +1,13 @@
+{
+  "image": "fruits.jpg",
+  "type": "count-level visual reference (NOT pixel ground truth)",
+  "how_obtained": "Counted by eye on the full-resolution photograph during development (Claude Code assistant, reviewed via image viewer). Not produced by the detector, not read by the detector. The candidate should confirm it.",
+  "apples": 3,
+  "oranges": 2,
+  "oranges_note": "the two orange fruits are tangerines/mandarins (Pexels description: 'apples and tangerines'); counted as ORANGE class",
+  "total": 5,
+  "notes": "3 red-yellow striped apples (two touching each other and one partly in front), 2 touching tangerines; fruits lie in a large wooden plate on blue/yellow cloth, dark background.",
+  "source_type": "internet",
+  "source_file": "pexels-tony-zohari-3296024-36737347.jpg",
+  "credit": "'Vibrant Fruits in Wooden Bowl Still Life' by Tony Zohari, Pexels License (pexels.com/photo/36737347); NOT taken by the candidate"
+}

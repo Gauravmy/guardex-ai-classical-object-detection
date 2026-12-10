@@ -1,0 +1,122 @@
+{
+  "synthetic": true,
+  "seed": 202,
+  "background": "light_wood",
+  "image": "stress3_light_wood_SYNTHETIC.jpg",
+  "width": 1600,
+  "height": 1200,
+  "objects": [
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 181.0,
+      "cy": 999.9,
+      "r": 90.2,
+      "touching": false,
+      "bbox": [
+        90,
+        909,
+        180,
+        180
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 1044.2,
+      "cy": 717.1,
+      "r": 97.8,
+      "touching": true,
+      "bbox": [
+        946,
+        619,
+        195,
+        195
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "red",
+      "cx": 1062.2,
+      "cy": 504.0,
+      "r": 116.2,
+      "touching": true,
+      "bbox": [
+        945,
+        387,
+        232,
+        232
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 1209.0,
+      "cy": 1008.2,
+      "r": 93.0,
+      "touching": false,
+      "bbox": [
+        1115,
+        915,
+        186,
+        186
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 971.4,
+      "cy": 1004.3,
+      "r": 109.6,
+      "touching": true,
+      "bbox": [
+        861,
+        894,
+        219,
+        219
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 1226.6,
+      "cy": 741.2,
+      "r": 88.2,
+      "touching": true,
+      "bbox": [
+        1138,
+        652,
+        176,
+        176
+      ]
+    },
+    {
+      "label": "APPLE",
+      "variety": "green",
+      "cx": 293.1,
+      "cy": 690.7,
+      "r": 100.8,
+      "touching": false,
+      "bbox": [
+        192,
+        589,
+        201,
+        201
+      ]
+    },
+    {
+      "label": "ORANGE",
+      "variety": "navel",
+      "cx": 825.6,
+      "cy": 871.6,
+      "r": 88.2,
+      "touching": true,
+      "bbox": [
+        737,
+        783,
+        176,
+        176
+      ]
+    }
+  ]
+}

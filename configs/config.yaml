@@ -1,0 +1,69 @@
+# Task 2 - apples & oranges with classical computer vision. All thresholds live here.
+# Sizes are relative to the image (fractions of the processing-image diagonal or of the
+# estimated fruit radius) so the same config works for different photo resolutions.
+
+preprocess:
+  max_side: 1000            # processing resolution (long side, px); results are mapped back
+  blur_ksize: 5             # Gaussian pre-blur against sensor / JPEG noise
+  white_balance: false      # gray-world on the BACKGROUND pixels (removes colour cast)
+  wb_max_border_chroma: 15  # ...only if the border is near-neutral (Lab chroma); coloured cloth -> skip
+  wb_gain_limits: [0.8, 1.25]
+
+segmentation:
+  border_frac: 0.05         # background colour statistics from a border band of this width
+  lightness_weight: 0.30    # L* weight in the background distance (low -> shadows ignored)
+  min_sigma_L: 4.0          # floors for the robust spread of the background (textureless cloth)
+  min_sigma_ab: 2.0
+  min_sigma_chromaticity: 0.004
+  chromaticity_weight: 0.5 # rg-chromaticity distance (shadow-invariant colour)
+  min_threshold: 6.0
+  hysteresis_low_rel: 0.45  # grow regions into connected pixels above this fraction of the threshold        # minimum distance (in robust sigmas) to count as foreground
+  surface_area_frac: 0.12   # a connected foreground region bigger than this fraction of the image is a
+                            # support surface (plate / board / cloth), not a fruit
+  surface_band_frac: 0.04   # surface colour is sampled in a band of this width along its outer edge
+  surface_min_removed: 0.5  # accept a surface only if it turns >= 50 % of its region into background
+  surface_min_object_frac: 0.002  # ...and an object of >= 0.2 % of the image remains inside it, off its rim
+  max_surface_modes: 3      # at most this many extra background colour modes
+  open_frac: 0.006          # opening kernel, fraction of image diagonal
+  close_frac: 0.012         # closing kernel, fraction of image diagonal
+  min_area_frac: 0.0015     # ignore blobs smaller than this fraction of the image area
+
+separation:
+  edge_barriers: true       # cut the mask along strong colour edges before the distance transform
+  edge_blur: 2.0
+  edge_channel_weights: [1.0, 2.0, 2.0]   # L*, a*, b*
+  edge_percentile: 96       # edges stronger than this percentile of the gradient inside the mask
+  edge_min: 40.0
+  edge_spec_margin_frac: 0.02  # no barriers within this distance of a specular highlight
+  edge_min_length_frac: 0.03  # ignore edge fragments shorter than this fraction of the diagonal
+  peak_window_rel: 0.9      # local-maximum window = rel * estimated fruit radius
+  min_peak_rel: 0.45        # a marker must be at least this "thick" (rel. to radius)
+  neck_ratio: 0.80          # two parts are separate objects if neck < ratio * smaller radius
+  weak_neck_ratio: 0.92     # ...or neck < this AND their colours differ
+  color_diff: 18.0          # Lab distance between part colours
+  region_open_rel: 0.5      # per-region opening disk = rel * fruit radius (removes shadow tails, slivers)
+
+filter:                     # shape checks for a single fruit
+  min_area_rel: 0.20        # area >= rel * pi * r_ref^2
+  min_circularity: 0.60
+  min_solidity: 0.85
+  max_aspect: 1.8
+  min_chroma: 12.0          # mean Lab chroma; grey / white regions are not fruit
+
+classifier:
+  # hue bands in degrees (0-360) used for pixel votes
+  red_band: [340, 18]       # wraps around 0
+  orange_band: [20, 48]
+  green_band: [55, 150]
+  min_saturation: 0.30      # pixels below are not used for hue votes (highlights, shadows)
+  streak_window_rel: 0.15   # local a* std window = rel * fruit radius
+  streak_neutral: 2.4       # median local a* std below this = no streak evidence
+  streak_scale: 0.8         # full apple evidence at neutral + scale
+  weights:                  # evidence points, see classifier.py
+    orange_fraction: 4.0
+    apple_colour_fraction: 3.0
+    hue_spread: 1.5
+    specular: 1.0
+    texture: 0.0             # reported only: on the test images apples were NOT smoother than oranges (see README)
+    streaks: 4.0             # red streaks on a yellow ground -> apple (one-sided; added after the real photo, see README)
+  sharpness: 1.6            # logistic slope turning evidence into a 0..1 score

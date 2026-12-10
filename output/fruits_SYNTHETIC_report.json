@@ -1,0 +1,515 @@
+{
+  "image": "fruits_SYNTHETIC.jpg",
+  "synthetic_image": true,
+  "width": 1600,
+  "height": 1200,
+  "method": "classical CV: Lab background model + Otsu, morphology, distance transform, marker-controlled watershed, shape filter, hand-crafted colour/texture rules",
+  "pretrained_models_used": false,
+  "apples": 5,
+  "oranges": 5,
+  "total": 10,
+  "runtime_ms": 2026.1,
+  "segmentation": {
+    "surface_modes_added": 0,
+    "threshold_sigma": 17.5,
+    "r_ref_px": 60.6,
+    "n_markers": 11,
+    "n_regions": 10
+  },
+  "fruits": [
+    {
+      "bbox": [
+        326,
+        75,
+        209,
+        217
+      ],
+      "centre": [
+        428.6,
+        182.1
+      ],
+      "area_px": 34481,
+      "shape": {
+        "circularity": 0.889,
+        "solidity": 0.992,
+        "aspect": 1.106
+      },
+      "features": {
+        "streak": 1.8286,
+        "f_orange": 0.2214,
+        "f_red": 0.6135,
+        "f_green": 0.0,
+        "f_apple_colour": 0.6135,
+        "hue_spread_deg": 5.4974,
+        "mean_hue_deg": 15.507,
+        "specular": 0.0133,
+        "texture": 8.4085,
+        "chroma": 41.6616,
+        "mean_bgr": [
+          31.6,
+          56.2,
+          128.7
+        ]
+      },
+      "label": "APPLE",
+      "orange_score": 0.067,
+      "confidence": 0.865,
+      "evidence": {
+        "colour_orange": 0.885,
+        "colour_apple": -1.84,
+        "hue_spread": 0.813,
+        "specular": -1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 1,
+      "gt_match": "APPLE"
+    },
+    {
+      "bbox": [
+        1064,
+        138,
+        199,
+        201
+      ],
+      "centre": [
+        1163.4,
+        237.8
+      ],
+      "area_px": 31136,
+      "shape": {
+        "circularity": 0.901,
+        "solidity": 0.993,
+        "aspect": 1.005
+      },
+      "features": {
+        "streak": 1.2547,
+        "f_orange": 1.0,
+        "f_red": 0.0,
+        "f_green": 0.0,
+        "f_apple_colour": 0.0,
+        "hue_spread_deg": 0.9083,
+        "mean_hue_deg": 28.7565,
+        "specular": 0.0,
+        "texture": 6.6746,
+        "chroma": 51.8018,
+        "mean_bgr": [
+          18.4,
+          83.5,
+          153.8
+        ]
+      },
+      "label": "ORANGE",
+      "orange_score": 1.0,
+      "confidence": 1.0,
+      "evidence": {
+        "colour_orange": 4.0,
+        "colour_apple": -0.0,
+        "hue_spread": 1.386,
+        "specular": 1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 2,
+      "gt_match": "ORANGE"
+    },
+    {
+      "bbox": [
+        362,
+        314,
+        197,
+        201
+      ],
+      "centre": [
+        459.1,
+        414.9
+      ],
+      "area_px": 30257,
+      "shape": {
+        "circularity": 0.897,
+        "solidity": 0.992,
+        "aspect": 1.081
+      },
+      "features": {
+        "streak": 2.1095,
+        "f_orange": 0.0791,
+        "f_red": 0.8377,
+        "f_green": 0.0,
+        "f_apple_colour": 0.8377,
+        "hue_spread_deg": 5.6419,
+        "mean_hue_deg": 11.9344,
+        "specular": 0.0166,
+        "texture": 8.9966,
+        "chroma": 43.0176,
+        "mean_bgr": [
+          32.7,
+          49.8,
+          129.6
+        ]
+      },
+      "label": "APPLE",
+      "orange_score": 0.01,
+      "confidence": 0.981,
+      "evidence": {
+        "colour_orange": 0.316,
+        "colour_apple": -2.513,
+        "hue_spread": 0.795,
+        "specular": -1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 3,
+      "gt_match": "APPLE"
+    },
+    {
+      "bbox": [
+        910,
+        304,
+        189,
+        180
+      ],
+      "centre": [
+        1002.4,
+        393.1
+      ],
+      "area_px": 25381,
+      "shape": {
+        "circularity": 0.89,
+        "solidity": 0.99,
+        "aspect": 1.056
+      },
+      "features": {
+        "streak": 1.8468,
+        "f_orange": 0.0079,
+        "f_red": 0.0,
+        "f_green": 0.9094,
+        "f_apple_colour": 0.9094,
+        "hue_spread_deg": 7.8071,
+        "mean_hue_deg": 66.8697,
+        "specular": 0.0311,
+        "texture": 6.7608,
+        "chroma": 37.8614,
+        "mean_bgr": [
+          54.2,
+          122.2,
+          112.0
+        ]
+      },
+      "label": "APPLE",
+      "orange_score": 0.003,
+      "confidence": 0.994,
+      "evidence": {
+        "colour_orange": 0.032,
+        "colour_apple": -2.728,
+        "hue_spread": 0.524,
+        "specular": -1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 4,
+      "gt_match": "APPLE"
+    },
+    {
+      "bbox": [
+        1042,
+        422,
+        220,
+        213
+      ],
+      "centre": [
+        1153.6,
+        529.3
+      ],
+      "area_px": 35201,
+      "shape": {
+        "circularity": 0.892,
+        "solidity": 0.991,
+        "aspect": 1.03
+      },
+      "features": {
+        "streak": 1.1311,
+        "f_orange": 1.0,
+        "f_red": 0.0,
+        "f_green": 0.0,
+        "f_apple_colour": 0.0,
+        "hue_spread_deg": 1.1235,
+        "mean_hue_deg": 30.2773,
+        "specular": 0.0,
+        "texture": 5.396,
+        "chroma": 52.3066,
+        "mean_bgr": [
+          19.0,
+          88.9,
+          156.9
+        ]
+      },
+      "label": "ORANGE",
+      "orange_score": 1.0,
+      "confidence": 1.0,
+      "evidence": {
+        "colour_orange": 4.0,
+        "colour_apple": -0.0,
+        "hue_spread": 1.36,
+        "specular": 1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 5,
+      "gt_match": "ORANGE"
+    },
+    {
+      "bbox": [
+        738,
+        659,
+        167,
+        176
+      ],
+      "centre": [
+        820.3,
+        746.9
+      ],
+      "area_px": 22295,
+      "shape": {
+        "circularity": 0.882,
+        "solidity": 0.989,
+        "aspect": 1.129
+      },
+      "features": {
+        "streak": 2.1264,
+        "f_orange": 0.0109,
+        "f_red": 0.9569,
+        "f_green": 0.0,
+        "f_apple_colour": 0.9569,
+        "hue_spread_deg": 4.8861,
+        "mean_hue_deg": 9.4975,
+        "specular": 0.0161,
+        "texture": 8.8961,
+        "chroma": 42.4317,
+        "mean_bgr": [
+          32.7,
+          50.5,
+          128.5
+        ]
+      },
+      "label": "APPLE",
+      "orange_score": 0.004,
+      "confidence": 0.992,
+      "evidence": {
+        "colour_orange": 0.044,
+        "colour_apple": -2.871,
+        "hue_spread": 0.889,
+        "specular": -1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 6,
+      "gt_match": "APPLE"
+    },
+    {
+      "bbox": [
+        888,
+        565,
+        212,
+        210
+      ],
+      "centre": [
+        996.2,
+        667.7
+      ],
+      "area_px": 34636,
+      "shape": {
+        "circularity": 0.877,
+        "solidity": 0.988,
+        "aspect": 1.011
+      },
+      "features": {
+        "streak": 1.2763,
+        "f_orange": 1.0,
+        "f_red": 0.0,
+        "f_green": 0.0,
+        "f_apple_colour": 0.0,
+        "hue_spread_deg": 1.1153,
+        "mean_hue_deg": 29.8118,
+        "specular": 0.0,
+        "texture": 6.1938,
+        "chroma": 53.2312,
+        "mean_bgr": [
+          19.5,
+          89.5,
+          160.1
+        ]
+      },
+      "label": "ORANGE",
+      "orange_score": 1.0,
+      "confidence": 1.0,
+      "evidence": {
+        "colour_orange": 4.0,
+        "colour_apple": -0.0,
+        "hue_spread": 1.361,
+        "specular": 1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 7,
+      "gt_match": "ORANGE"
+    },
+    {
+      "bbox": [
+        184,
+        762,
+        219,
+        205
+      ],
+      "centre": [
+        293.0,
+        864.9
+      ],
+      "area_px": 34662,
+      "shape": {
+        "circularity": 0.893,
+        "solidity": 0.993,
+        "aspect": 1.122
+      },
+      "features": {
+        "streak": 1.9779,
+        "f_orange": 0.16,
+        "f_red": 0.6607,
+        "f_green": 0.0,
+        "f_apple_colour": 0.6607,
+        "hue_spread_deg": 5.508,
+        "mean_hue_deg": 14.8059,
+        "specular": 0.0097,
+        "texture": 8.7049,
+        "chroma": 40.0727,
+        "mean_bgr": [
+          29.4,
+          52.4,
+          121.8
+        ]
+      },
+      "label": "APPLE",
+      "orange_score": 0.04,
+      "confidence": 0.919,
+      "evidence": {
+        "colour_orange": 0.64,
+        "colour_apple": -1.982,
+        "hue_spread": 0.812,
+        "specular": -0.948,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 8,
+      "gt_match": "APPLE"
+    },
+    {
+      "bbox": [
+        480,
+        890,
+        199,
+        196
+      ],
+      "centre": [
+        579.0,
+        987.2
+      ],
+      "area_px": 30502,
+      "shape": {
+        "circularity": 0.901,
+        "solidity": 0.993,
+        "aspect": 1.026
+      },
+      "features": {
+        "streak": 1.3654,
+        "f_orange": 1.0,
+        "f_red": 0.0,
+        "f_green": 0.0,
+        "f_apple_colour": 0.0,
+        "hue_spread_deg": 0.8972,
+        "mean_hue_deg": 27.1978,
+        "specular": 0.0,
+        "texture": 6.8697,
+        "chroma": 52.4029,
+        "mean_bgr": [
+          18.5,
+          80.6,
+          154.8
+        ]
+      },
+      "label": "ORANGE",
+      "orange_score": 1.0,
+      "confidence": 1.0,
+      "evidence": {
+        "colour_orange": 4.0,
+        "colour_apple": -0.0,
+        "hue_spread": 1.388,
+        "specular": 1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 9,
+      "gt_match": "ORANGE"
+    },
+    {
+      "bbox": [
+        1258,
+        810,
+        221,
+        217
+      ],
+      "centre": [
+        1367.4,
+        917.8
+      ],
+      "area_px": 37627,
+      "shape": {
+        "circularity": 0.898,
+        "solidity": 0.993,
+        "aspect": 1.021
+      },
+      "features": {
+        "streak": 1.087,
+        "f_orange": 1.0,
+        "f_red": 0.0,
+        "f_green": 0.0,
+        "f_apple_colour": 0.0,
+        "hue_spread_deg": 0.7623,
+        "mean_hue_deg": 27.0647,
+        "specular": 0.0,
+        "texture": 5.9346,
+        "chroma": 48.2613,
+        "mean_bgr": [
+          16.5,
+          72.6,
+          140.2
+        ]
+      },
+      "label": "ORANGE",
+      "orange_score": 1.0,
+      "confidence": 1.0,
+      "evidence": {
+        "colour_orange": 4.0,
+        "colour_apple": -0.0,
+        "hue_spread": 1.405,
+        "specular": 1.0,
+        "texture": 0.0,
+        "streaks": -0.0
+      },
+      "id": 10,
+      "gt_match": "ORANGE"
+    }
+  ],
+  "rejected_regions": [],
+  "evaluation_vs_ground_truth": {
+    "gt_total": 10,
+    "gt_apples": 5,
+    "gt_oranges": 5,
+    "detected": 10,
+    "matched": 10,
+    "false_detections": 0,
+    "missed": 0,
+    "misclassified": 0,
+    "label_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+  }
+}
