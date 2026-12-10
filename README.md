@@ -206,6 +206,28 @@ guardex-ai-classical-object-detection/
 └── PHOTO_SEARCH_LOG.md      how the photo was chosen, and why it has 3 + 2 fruits
 ```
 
+## How this project was developed
+
+This project was developed with substantial AI assistance. The code, tests and evaluation scripts were
+developed and run with assistance from an AI coding assistant (Claude, using Claude Code). The project
+documentation was also prepared with AI assistance, in working sessions directed by the repository owner,
+Gaurav Dhakad. The Co-Authored-By trailer in the commit history records this assistance and is why GitHub
+lists claude under Contributors.
+
+Gaurav Dhakad's role:
+
+- provided the Guardex AI assignment brief and set the constraints for the work: classical computer
+  vision only, no pretrained detectors, no fabricated results, and honest reporting of limitations;
+- reviewed and approved the technical plan before implementation started;
+- required a real, openly licensed photograph with recorded attribution, asked for a further search
+  when the chosen photo turned out to have 3 apples + 2 tangerines, and required that deviation to be
+  disclosed rather than hidden;
+- reviewed the final results and reports, confirmed the GitHub account, authorised publication, and
+  takes responsibility for the published content.
+
+The results in this README were produced by running the scripts in this repository; the tables were
+copied from the files those runs wrote to `output/`, where they can be checked.
+
 ## License
 
 Source code and documentation: MIT, see [LICENSE](LICENSE). The photograph `input/fruits.jpg` is **not**
